@@ -16,6 +16,7 @@ const REASON =
 const ENTRY = `Bitcoin closes 7 December at $${PRICE_USD.toLocaleString("en-US")}. ${REASON}`;
 
 // Gate: the entry must be a single text of 1-240 characters.
+// This entry is 160 characters.
 if (ENTRY.length < 1 || ENTRY.length > 240) {
   throw new Error(`Entry length ${ENTRY.length} is outside the 1-240 character gate.`);
 }
